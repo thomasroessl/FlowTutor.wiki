@@ -7,7 +7,7 @@ To enhance the learning experience, FlowTutor empowers educators by providing us
 
 ## Overview
 
-![Overview](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/356cf5b2c47fdb95a5c145b36e5017144da9e849/screenshots/001-overview.png)
+![Overview](/screenshots/001-overview.png)
 
 Upon startup, an empty program is created. It contains only the *main* function. For ease of use, the *stdio* header is included by default.
 
