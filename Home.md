@@ -7,7 +7,7 @@ To enhance the learning experience, FlowTutor empowers educators by providing us
 
 ## Overview
 
-![Overview](/screenshots/001-overview.png)
+[[/images/001-overview.png|Overview]]
 
 Upon startup, an empty program is created. It contains only the *main* function. For ease of use, the *stdio* header is included by default.
 
@@ -22,39 +22,39 @@ Below the drawing area and source code are controls for compiling and running th
 ## Node types
 
 ### Declaration
-![Declaration](/screenshots/002-declaration.png)
+[[/images/002-declaration.png|Declaration]]
 
 ### Assignment
-![Assignment](/screenshots/003-assignment.png)
+[[/images/003-assignment.png|Assignment]]
 
 ### Conditional
-![Conditional](/screenshots/004-conditional.png)
+[[/images/004-conditional.png|Conditional]]
 
 ### For-loop
-![For-loop](/screenshots/005-for-loop.png)
+[[/images/005-for-loop.png|For-loop]]
 
 ### While-loop
-![While-loop](/screenshots/006-while-loop.png)
+[[/images/006-while-loop.png|While-loop]]
 
 ### Do-while-loop
-![Do-while-loop](/screenshots/007-do-while-loop.png)
+[[/images/007-do-while-loop.png|Do-while-loop]]
 
 ### Input
-![Input](/screenshots/008-input.png)
+[[/images/008-input.png|Input]]
 
 ### Output
-![Output](/screenshots/009-output.png)
+[[/images/009-output.png|Output]]
 
 ### Call
-![Call](/screenshots/010-call.png)
+[[/images/010-call.png|Call]]
 
 ### Code snippet
-![Code snippet](/screenshots/011-code-snippet.png)
+[[/images/011-code-snippet.png|Code snippet]]
 
 A code snippet node makes it possible to insert custom code fragments, that are not covered by the available nodes.
 
 ### Custom template
-![Custom template](/screenshots/012-template.png)
+[[/images/012-template.png|Custom template]]
 
 Templates enable custom node types and are defined by configuration files in the template directory.
 
@@ -111,35 +111,35 @@ Templates enable custom node types and are defined by configuration files in the
     - Parameters are inserted with the following pattern: `${VAR_NAME}`, where *VAR_NAME* is the name of a parameter.
 
 ## Functions
-![Function definition](/screenshots/013-function-definition.png)
+[[/images/013-function-definition.png|Function definition]]
 
 New functions are added with the plus symbol above the drawing area and can be called with a *call* node.
 
 ## Includes
-![Includes](/screenshots/014-includes.png)
+[[/images/014-includes.png|Includes]]
 
 ## Preprocessor Definitions
-![Preprocessor Definitions](/screenshots/015-preprocessor-definitions.png)
+[[/images/015-preprocessor-definitions.png|Preprocessor Definitions]]
 
 ## Type definitions
-![Type definitions](/screenshots/016-type-definitions.png)
+[[/images/016-type-definitions.png|Type definitions]]
 
 ## Structures
-![Structures](/screenshots/017-structures.png)
+[[/images/017-structures.png|Structures]]
 
 ## Debugger
-![Debugger](/screenshots/018-debugger.png)
+[[/images/018-debugger.png|Debugger]]
 
 ### Break points
-![Break points](/screenshots/019-break-points.png)
+[[/images/019-break-points.png|Break points]]
 
 ## Comments
-![Comments](/screenshots/020-comment.png)
+[[/images/020-comment.png|Comments]]
 
-![Comment out](/screenshots/021-comment-out.png)
+[[/images/021-comment-out.png|Comment out]]
 
 ## File paths
-![File paths](/screenshots/022-file-paths.png)
+[[/images/022-file-paths.png|File paths]]
 
 In the menubar under *Help* -> *Paths*, one can access a list of paths, that are used in the program. 
 
@@ -147,4 +147,4 @@ In the menubar under *Help* -> *Paths*, one can access a list of paths, that are
 
 ## Links
 
-[Python to-do](Python-To-Do)
+[Python to-do](python-to-do)
