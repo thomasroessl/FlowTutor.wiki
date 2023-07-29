@@ -22,39 +22,39 @@ Below the drawing area and source code are controls for compiling and running th
 ## Node types
 
 ### Declaration
-![Declaration](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/002-declaration.png)
+![Declaration](/screenshots/002-declaration.png)
 
 ### Assignment
-![Assignment](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/003-assignment.png)
+![Assignment](/screenshots/003-assignment.png)
 
 ### Conditional
-![Conditional](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/004-conditional.png)
+![Conditional](/screenshots/004-conditional.png)
 
 ### For-loop
-![For-loop](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/005-for-loop.png)
+![For-loop](/screenshots/005-for-loop.png)
 
 ### While-loop
-![While-loop](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/006-while-loop.png)
+![While-loop](/screenshots/006-while-loop.png)
 
 ### Do-while-loop
-![Do-while-loop](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/007-do-while-loop.png)
+![Do-while-loop](/screenshots/007-do-while-loop.png)
 
 ### Input
-![Input](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/008-input.png)
+![Input](/screenshots/008-input.png)
 
 ### Output
-![Output](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/009-output.png)
+![Output](/screenshots/009-output.png)
 
 ### Call
-![Call](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/010-call.png)
+![Call](/screenshots/010-call.png)
 
 ### Code snippet
-![Code snippet](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/011-code-snippet.png)
+![Code snippet](/screenshots/011-code-snippet.png)
 
 A code snippet node makes it possible to insert custom code fragments, that are not covered by the available nodes.
 
 ### Custom template
-![Custom template](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/012-template.png)
+![Custom template](/screenshots/012-template.png)
 
 Templates enable custom node types and are defined by configuration files in the template directory.
 
@@ -111,38 +111,37 @@ Templates enable custom node types and are defined by configuration files in the
     - Parameters are inserted with the following pattern: `${VAR_NAME}`, where *VAR_NAME* is the name of a parameter.
 
 ## Functions
-![Function definition](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/013-function-definition.png)
+![Function definition](/screenshots/013-function-definition.png)
 
 New functions are added with the plus symbol above the drawing area and can be called with a *call* node.
 
 ## Includes
-![Includes](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/014-includes.png)
+![Includes](/screenshots/014-includes.png)
 
 ## Preprocessor Definitions
-![Preprocessor Definitions](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/015-preprocessor-definitions.png)
+![Preprocessor Definitions](/screenshots/015-preprocessor-definitions.png)
 
 ## Type definitions
-![Type definitions](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/016-type-definitions.png)
+![Type definitions](/screenshots/016-type-definitions.png)
 
 ## Structures
-![Structures](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/017-structures.png)
+![Structures](/screenshots/017-structures.png)
 
 ## Debugger
-![Debugger](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/018-debugger.png)
+![Debugger](/screenshots/018-debugger.png)
 
 ### Break points
-![Break points](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/019-break-points.png)
+![Break points](/screenshots/019-break-points.png)
 
 ## Comments
-![Comments](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/020-comment.png)
+![Comments](/screenshots/020-comment.png)
 
-![Comment out](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/021-comment-out.png)
+![Comment out](/screenshots/021-comment-out.png)
 
 ## File paths
-![File paths](https://tea.iue.tuwien.ac.at/roessl/FlowTutor/raw/commit/54574dd7971f4311e9d0594953a12f740d60abee/screenshots/022-file-paths.png)
+![File paths](/screenshots/022-file-paths.png)
 
 In the menubar under *Help* -> *Paths*, one can access a list of paths, that are used in the program. 
-
 
 
 
