@@ -5,27 +5,27 @@ The flowchart nodes are configured with JSON files. Each node type has a corresp
 - label: The name of the node shown to the user (e.g. on button labels).
 - node_label (optional): The text that is displayed on the drawn node in the flowchart. Can be a Jinja template string (see also the body property).
 - shape_id: The shape of the node. Can be one of the following:
-    - data
-      - [[/images/data.png]]
-    - data_internal
-      - [[/images/data_internal.png]]
-    - process
-      - [[/images/process.png]]
-    - predefined_process
-      - [[/images/predefined_process.png]]
-    - preparation
-      - [[/images/preparation.png]]
-    - decision
-      - [[/images/decision.png]]
-    - terminator
-      - [[/images/terminator.png]]
+    - data  
+    [[/images/data.png]]
+    - data_internal  
+    [[/images/data_internal.png]]
+    - process  
+    [[/images/process.png]]
+    - predefined_process  
+    [[/images/predefined_process.png]]
+    - preparation  
+    [[/images/preparation.png]]
+    - decision  
+    [[/images/decision.png]]
+    - terminator  
+    [[/images/terminator.png]]
 - control_flow (optional):
-    - loop
-      - [[/images/loop_flow.png]]
-    - post-loop
-      - [[/images/post_loop_flow.png]]
-    - decision
-      - [[/images/decision_flow.png]]
+    - loop  
+    [[/images/loop_flow.png]]
+    - post-loop  
+    [[/images/post_loop_flow.png]]
+    - decision  
+    [[/images/decision_flow.png]]
 - color (optional): The color of the node, defined by its RGB values
 - parameters: The user facing parameters, that can be changed when using the node. A parameter has the following properties:
     - name: The name that is referenced in the template body, to insert the argument.
