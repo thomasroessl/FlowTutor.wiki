@@ -1,7 +1,37 @@
+The flowchart nodes are configured with JSON files. Each node type has a corresponding configuration.
 
+## Properties
+
+- label: The name of the node shown to the user (e.g. on button labels).
+- node_label (optional): The text that is displayed on the drawn node in the flowchart. Can be a Jinja template string (see also the body property).
+- shape_id: The shape of the node. Can be one of the following:
+    - data [[/images/data.png]]
+    - data_internal
+    - process
+    - predefined_process
+    - preparation
+    - decision
+    - terminator
+- control_flow (optional):
+    - loop
+    - post-loop
+    - decision
+- color (optional): The color of the node, defined by its RGB values
+- parameters: The user facing parameters, that can be changed when using the node. A parameter has the following properties:
+    - name: The name that is referenced in the template body, to insert the argument.
+    - label: The user facing label of the parameter.
+    - default (optional): The default value of the parameter.
+    - options (optional): A predifned list of values, that the parameter is constrained to. The user is presented with a dropdown.
+    - visible: An expression in Python syntax, that can reference other parameters, to conditionally hide this parameter.
+- body (optional): A string that are inserted in the source code. If this value is omitted, a Jinja template file of the same name, as the configuration must be present (e.g. for `while-loop.template.json` there has to be a file called `while-loop.jinja`). Documentation for the Jinja template syntax can be found [here](https://jinja.palletsprojects.com/en/3.1.x/templates/).
+
+## Example
+
+### open_file.template.json
 ```json
 {
-    "label": "Open File",
+    "label": "Open file",
+    "node_label": "Open file: {{FILE}} as {{VAR_NAME}}",
     "shape_id": "data",
     "color": "(147, 171, 255)",
     "parameters": [
@@ -26,25 +56,69 @@
                 "a+"
             ]
         }
-    ],
-    "body": [
-        "FILE *${VAR_NAME};",
-        "${VAR_NAME} = fopen(${FILE}, \"${MODE}\");"
     ]
 }
 ```
-- label: The name of the node shown to the user.
-- shape_id: The shape of the node. Can be one of the following:
-    - data
-    - process
-    - preparation
-    - decision
-    - terminator
-- color (optional): The color of the node, defined by its RGB values
-- parameters: The user facing parameters, that can be changed when using the node. A parameter has the following properties:
-    - name: The name that is referenced in the template body, to insert the argument.
-    - label: The user facing label of the parameter.
-    - default (optional): The default value of the parameter.
-    - options (optional): A predifned list of values, that the parameter is constrained to. The user is presented with a dropdown.
-- body: A single string or list of string of lines, that are inserted in the source code, for the template.
-    - Parameters are inserted with the following pattern: `${VAR_NAME}`, where *VAR_NAME* is the name of a parameter.
+### open_file.jinja
+```jinja
+FILE *{{VAR_NAME}};
+{{VAR_NAME}} = fopen({{FILE}}, "{{MODE}}");
+```
+
+### declaration.template.json
+```json
+{
+    "label": "Declaration",
+    "node_label": "{% if IS_STATIC %}static {% endif %}{{VAR_TYPE}} {% if IS_POINTER %}*{% endif %}{{VAR_NAME}}{% if IS_ARRAY %}[{{ARRAY_SIZE}}]{% endif %}{% if VAR_VALUE %} = {{VAR_VALUE}}{% endif %}",
+    "shape_id": "data_internal",
+    "parameters": [
+        {
+            "name": "VAR_NAME",
+            "label": "Name"
+        },
+        {
+            "name": "VAR_TYPE",
+            "label": "Type",
+            "default": "int",
+            "options": [
+                "char",
+                "unsigned char",
+                "short",
+                "unsigned short",
+                "int",
+                "unsigned int",
+                "long",
+                "unsigned long",
+                "float",
+                "double",
+                "long double"
+            ]
+        },
+        {
+            "name": "IS_POINTER",
+            "label": "Pointer",
+            "type": "checkbox"
+        },
+        {
+            "name": "IS_ARRAY",
+            "label": "Array",
+            "type": "checkbox"
+        },
+        {
+            "name": "ARRAY_SIZE",
+            "label": "Size",
+            "visible": "IS_ARRAY" 
+        },
+        {
+            "name": "IS_STATIC",
+            "label": "Static",
+            "type": "checkbox"
+        },
+        {
+            "name": "VAR_VALUE",
+            "label": "Value"
+        }
+    ],
+    "body": "{% if IS_STATIC %}static {% endif %}{{VAR_TYPE}} {% if IS_POINTER %}*{% endif %}{{VAR_NAME}}{% if IS_ARRAY %}[{{ARRAY_SIZE}}]{% endif %}{% if VAR_VALUE %} = {{VAR_VALUE}}{% endif %};"
+}
+```
