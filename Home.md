@@ -142,9 +142,3 @@ New functions are added with the plus symbol above the drawing area and can be c
 [[/images/022-file-paths.png|File paths]]
 
 In the menubar under *Help* -> *Paths*, one can access a list of paths, that are used in the program. 
-
-
-
-## Links
-
-[Python to-do](python-to-do)
