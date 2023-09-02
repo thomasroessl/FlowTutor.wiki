@@ -5,7 +5,8 @@ The flowchart nodes are configured with JSON files. Each node type has a corresp
 - label: The name of the node shown to the user (e.g. on button labels).
 - node_label (optional): The text that is displayed on the drawn node in the flowchart. Can be a Jinja template string (see also the body property).
 - shape_id: The shape of the node. Can be one of the following:
-    - data [[/images/data.png]]
+    - data
+      - [[/images/data.png]]
     - data_internal
     - process
     - predefined_process
