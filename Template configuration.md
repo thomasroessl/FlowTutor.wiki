@@ -1,5 +1,7 @@
 The flowchart nodes are configured with JSON files. Each node type has a corresponding configuration.
 
+These configurations are found in the flowtutor directory under `templates`, each available language has its own directory.
+
 ## Properties
 
 - label: The name of the node shown to the user (e.g. on button labels).
@@ -27,13 +29,13 @@ The flowchart nodes are configured with JSON files. Each node type has a corresp
     - decision  
     [[/images/decision_flow.png]]
 - color (optional): The color of the node, defined by its RGB values
-- parameters: The user facing parameters, that can be changed when using the node. A parameter has the following properties:
+- parameters: The user-facing parameters, that can be changed when using the node. A parameter has the following properties:
     - name: The name that is referenced in the template body, to insert the argument.
-    - label: The user facing label of the parameter.
+    - label: The user-facing label of the parameter.
     - default (optional): The default value of the parameter.
-    - options (optional): A predifned list of values, that the parameter is constrained to. The user is presented with a dropdown.
+    - options (optional): A predefined list of values, that the parameter is constrained to. The user is presented with a dropdown.
     - visible: An expression in Python syntax, that can reference other parameters, to conditionally hide this parameter.
-- body (optional): A string that are inserted in the source code. If this value is omitted, a Jinja template file of the same name, as the configuration must be present (e.g. for `while-loop.template.json` there has to be a file called `while-loop.jinja`). Documentation for the Jinja template syntax can be found [here](https://jinja.palletsprojects.com/en/3.1.x/templates/).
+- body (optional): A string that is inserted in the source code. If this value is omitted, a Jinja template file of the same name as the configuration must be present (e.g. for `while-loop.template.json` there has to be a file called `while-loop.jinja`). Documentation for the Jinja template syntax can be found [here](https://jinja.palletsprojects.com/en/3.1.x/templates/).
 
 ## Example
 
